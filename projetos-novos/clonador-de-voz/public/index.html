@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clonador de Voz</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,sans-serif;background:#0b0b10;color:#eee}
+  main{max-width:720px;margin:0 auto;padding:32px 16px} h1{margin:0 0 4px} .sub{color:#999;margin:0 0 24px;font-size:14px}
+  section{background:#15151c;border:1px solid #262633;border-radius:12px;padding:20px;margin-bottom:20px}
+  h2{font-size:16px;margin:0 0 12px} input,select,textarea{width:100%;background:#1e1e29;color:#fff;border:1px solid #33334a;border-radius:8px;padding:10px;font:inherit;margin-bottom:10px}
+  textarea{height:200px;resize:vertical} button{background:#7c5cff;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:inherit;cursor:pointer}
+  button:disabled{opacity:.5;cursor:default} .row{display:flex;gap:8px} .row button{background:#2a2a38}
+  .hint{font-size:12px;color:#888;margin:-4px 0 10px} .err{background:#4a1d1d;border:1px solid #8a3030;padding:10px;border-radius:8px;margin-bottom:16px;display:none}
+  label.c{display:flex;gap:8px;font-size:13px;color:#ccc;margin-bottom:12px} label.c input{width:auto;margin:3px 0 0}
+  .sl{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:12px;color:#aaa;margin-bottom:12px} .sl input{padding:0;margin:4px 0 0}
+  audio{width:100%;margin-top:14px} a{color:#a99bff}
+</style>
+</head>
+<body>
+<main>
+  <h1>🎙️ Clonador de Voz</h1>
+  <p class="sub">Anexe um MP3 com a voz, salve, e transforme qualquer texto em áudio com ela.</p>
+  <div class="err" id="err"></div>
+
+  <section>
+    <h2>1. Salvar uma nova voz</h2>
+    <input id="name" placeholder="Nome da voz (ex: Narrador do canal)">
+    <input id="file" type="file" accept="audio/mpeg,.mp3">
+    <div class="hint">Dica: 1 a 3 minutos de fala limpa, sem música de fundo, dão o melhor resultado.</div>
+    <label class="c"><input type="checkbox" id="consent"> Confirmo que esta voz é minha ou que tenho autorização da pessoa para cloná-la.</label>
+    <button id="save">Salvar voz</button>
+  </section>
+
+  <section>
+    <h2>2. Gerar áudio</h2>
+    <div class="row"><select id="voice"></select><button id="del" title="Apagar voz">🗑️</button></div>
+    <textarea id="text" maxlength="5000" placeholder="Cole aqui o texto do seu vídeo..."></textarea>
+    <div class="sl">
+      <label>Expressividade ↔ Estabilidade <span id="stv">0.50</span><input id="st" type="range" min="0" max="1" step="0.05" value="0.5"></label>
+      <label>Semelhança com a voz <span id="siv">0.80</span><input id="si" type="range" min="0" max="1" step="0.05" value="0.8"></label>
+    </div>
+    <button id="go">Gerar áudio</button>
+    <div id="out"></div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const showErr = (m) => { $("err").textContent = m; $("err").style.display = m ? "block" : "none"; };
+
+async function loadVoices(select) {
+  const r = await fetch("/api/vozes"); const d = await r.json();
+  if (!r.ok) return showErr(d.error);
+  $("voice").innerHTML = d.voices.length ? d.voices.map(v => `<option value="${v.id}">${v.name.replace(/</g,"&lt;")}</option>`).join("") : '<option value="">Nenhuma voz salva ainda</option>';
+  if (select) $("voice").value = select;
+}
+$("st").oninput = () => $("stv").textContent = (+$("st").value).toFixed(2);
+$("si").oninput = () => $("siv").textContent = (+$("si").value).toFixed(2);
+
+$("save").onclick = async () => {
+  showErr("");
+  const f = $("file").files[0];
+  if (!$("consent").checked) return showErr("Confirme que a voz é sua ou que você tem autorização.");
+  if (!f) return showErr("Anexe um arquivo MP3.");
+  $("save").disabled = true; $("save").textContent = "Salvando...";
+  const r = await fetch("/api/vozes?name=" + encodeURIComponent($("name").value), { method: "POST", body: f });
+  const d = await r.json();
+  $("save").disabled = false; $("save").textContent = "Salvar voz";
+  if (!r.ok) return showErr(d.error);
+  $("name").value = ""; $("file").value = ""; $("consent").checked = false;
+  loadVoices(d.id);
+};
+
+$("del").onclick = async () => {
+  const id = $("voice").value;
+  if (!id || !confirm("Apagar esta voz?")) return;
+  await fetch("/api/vozes?id=" + encodeURIComponent(id), { method: "DELETE" });
+  loadVoices();
+};
+
+$("go").onclick = async () => {
+  showErr("");
+  $("go").disabled = true; $("go").textContent = "Gerando...";
+  const r = await fetch("/api/falar", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ voiceId: $("voice").value, text: $("text").value, stability: +$("st").value, similarity: +$("si").value }) });
+  $("go").disabled = false; $("go").textContent = "Gerar áudio";
+  if (!r.ok) return showErr((await r.json()).error);
+  const url = URL.createObjectURL(await r.blob());
+  $("out").innerHTML = `<audio controls src="${url}"></audio><p><a href="${url}" download="narracao.mp3">⬇️ Baixar MP3</a></p>`;
+};
+loadVoices();
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "clonador-de-voz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anexe um MP3, salve a voz e transforme texto em áudio com ela.",
+  "scripts": { "start": "node --env-file-if-exists=.env server.js" },
+  "engines": { "node": ">=20.6" }
+}
