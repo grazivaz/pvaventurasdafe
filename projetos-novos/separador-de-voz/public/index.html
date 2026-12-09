@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Separador de Voz</title>
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,sans-serif;background:#0b0b10;color:#eee}
+  main{max-width:720px;margin:0 auto;padding:32px 16px} h1{margin:0 0 4px} .sub{color:#999;margin:0 0 24px;font-size:14px}
+  section{background:#15151c;border:1px solid #262633;border-radius:12px;padding:20px;margin-bottom:20px}
+  input[type=file]{width:100%;background:#1e1e29;color:#fff;border:1px solid #33334a;border-radius:8px;padding:10px;margin-bottom:12px}
+  label.r{display:block;font-size:14px;margin-bottom:8px;color:#ccc} button{background:#7c5cff;color:#fff;border:0;border-radius:8px;padding:10px 18px;font:inherit;cursor:pointer}
+  button:disabled{opacity:.5;cursor:default} .err{background:#4a1d1d;border:1px solid #8a3030;padding:10px;border-radius:8px;margin-bottom:16px;display:none}
+  .bar{height:8px;background:#262633;border-radius:4px;margin-top:14px;overflow:hidden;display:none}.bar div{height:100%;width:0;background:#7c5cff;transition:width .4s}
+  .stem{border-top:1px solid #262633;padding:14px 0} .stem b{display:block;margin-bottom:6px} audio{width:100%} a{color:#a99bff;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>🎚️ Separador de Voz</h1>
+  <p class="sub">Envie sua música e receba a voz separada dos instrumentos.</p>
+  <div class="err" id="err"></div>
+  <section>
+    <input id="file" type="file" accept="audio/*,.mp3,.wav,.flac,.m4a">
+    <label class="r"><input type="radio" name="modo" value="voz" checked> Voz + instrumental (2 faixas)</label>
+    <label class="r"><input type="radio" name="modo" value="tudo"> Voz, bateria, baixo e outros (4 faixas)</label>
+    <button id="go">Separar</button>
+    <div class="bar" id="bar"><div id="fill"></div></div>
+    <p id="msg" style="font-size:13px;color:#999"></p>
+  </section>
+  <section id="result" style="display:none"></section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const showErr = (m) => { $("err").textContent = m; $("err").style.display = m ? "block" : "none"; };
+$("go").onclick = async () => {
+  showErr("");
+  const f = $("file").files[0];
+  if (!f) return showErr("Escolha um arquivo de áudio.");
+  $("go").disabled = true; $("result").style.display = "none";
+  $("bar").style.display = "block"; $("fill").style.width = "3%"; $("msg").textContent = "Enviando...";
+  const modo = document.querySelector("input[name=modo]:checked").value;
+  const r = await fetch(`/api/separar?modo=${modo}&name=${encodeURIComponent(f.name)}`, { method: "POST", body: f });
+  const d = await r.json();
+  if (!r.ok) { $("go").disabled = false; $("bar").style.display = "none"; return showErr(d.error); }
+  $("msg").textContent = "Separando (pode levar alguns minutos)...";
+  const t = setInterval(async () => {
+    const j = await (await fetch("/api/jobs/" + d.id)).json();
+    if (j.status === "processando") { $("fill").style.width = Math.max(5, j.progress || 0) + "%"; return; }
+    clearInterval(t); $("go").disabled = false; $("bar").style.display = "none"; $("msg").textContent = "";
+    if (j.status === "erro") return showErr(j.error);
+    $("result").style.display = "block";
+    $("result").innerHTML = j.files.map(x => `<div class="stem"><b>${x.label}</b><audio controls src="/api/jobs/${d.id}/${x.file}"></audio><a href="/api/jobs/${d.id}/${x.file}" download="${x.file}">⬇️ Baixar MP3</a></div>`).join("");
+  }, 2000);
+};
+</script>
+</body>
+</html>

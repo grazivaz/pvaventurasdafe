@@ -1,0 +1,8 @@
+{
+  "name": "separador-de-voz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Envie uma música e separe a voz dos instrumentos.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
