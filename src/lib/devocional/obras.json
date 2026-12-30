@@ -1,0 +1,494 @@
+{
+ "obras": {
+  "amanhecer": {
+   "arquivo": "amanhecer.webp",
+   "largura": 878,
+   "altura": 1200,
+   "titulo": "Nascer do sol no Matterhorn",
+   "autor": "Albert Bierstadt",
+   "ano": "depois de 1875",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Montanha nevada tingida de rosa pelo nascer do sol, com pinheiros à frente"
+  },
+  "pastor": {
+   "arquivo": "pastor.webp",
+   "largura": 1200,
+   "altura": 850,
+   "titulo": "Pastora e seu rebanho",
+   "autor": "Anton Mauve",
+   "ano": "século XIX",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Pastora caminha à frente de um rebanho de ovelhas ao entardecer"
+  },
+  "avo": {
+   "arquivo": "avo.webp",
+   "largura": 984,
+   "altura": 1200,
+   "titulo": "Idosa em oração",
+   "autor": "Matthias Stom",
+   "ano": "por volta de 1640",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mulher idosa, de mãos postas, ora à luz de uma vela",
+   "foco": "50% 30%"
+  },
+  "oracao": {
+   "arquivo": "oracao.webp",
+   "largura": 864,
+   "altura": 1200,
+   "titulo": "Jovem em oração",
+   "autor": "Jean-Jacques Henner",
+   "ano": "século XIX",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Jovem de perfil, de mãos postas em oração"
+  },
+  "montanhas": {
+   "arquivo": "montanhas.webp",
+   "largura": 1200,
+   "altura": 825,
+   "titulo": "Montanhas Rochosas do Canadá, Lago Louise",
+   "autor": "Albert Bierstadt",
+   "ano": "por volta de 1889",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Lago cercado por altas montanhas nevadas"
+  },
+  "caminho": {
+   "arquivo": "caminho.webp",
+   "largura": 961,
+   "altura": 1200,
+   "titulo": "As faias",
+   "autor": "Asher Brown Durand",
+   "ano": "1845",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Caminho entre grandes árvores leva a um campo iluminado"
+  },
+  "flores": {
+   "arquivo": "flores.webp",
+   "largura": 995,
+   "altura": 1200,
+   "titulo": "Buquê de flores em um vaso",
+   "autor": "Vincent van Gogh",
+   "ano": "1890",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Vaso cheio de flores brancas, amarelas e vermelhas sobre fundo azul"
+  },
+  "lago": {
+   "arquivo": "lago.webp",
+   "largura": 1200,
+   "altura": 560,
+   "titulo": "A tempestade se afasta",
+   "autor": "John Frederick Kensett",
+   "ano": "1872",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Água muito calma com pequenos barcos ao longe, sob o céu que clareia",
+   "foco": "30% 50%"
+  },
+  "bordado": {
+   "arquivo": "bordado.webp",
+   "largura": 958,
+   "altura": 1200,
+   "titulo": "A costura do mês",
+   "autor": "Enoch Wood Perry",
+   "ano": "1876",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Moça costura junto à janela, ao lado de vasos de flores"
+  },
+  "jardim": {
+   "arquivo": "jardim.webp",
+   "largura": 1200,
+   "altura": 800,
+   "titulo": "Flores da primavera em Montclair",
+   "autor": "George Inness",
+   "ano": "por volta de 1891",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Pomar florido em um campo verde na primavera"
+  },
+  "passaros": {
+   "arquivo": "passaros.webp",
+   "largura": 1200,
+   "altura": 1034,
+   "titulo": "Beija-flor e flores de macieira",
+   "autor": "Martin Johnson Heade",
+   "ano": "1875",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Beija-flor pousado em um galho de macieira florido",
+   "foco": "58% 60%"
+  },
+  "vela": {
+   "arquivo": "vela.webp",
+   "largura": 843,
+   "altura": 1200,
+   "titulo": "Madalena penitente",
+   "autor": "Georges de La Tour",
+   "ano": "por volta de 1640",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mulher em silêncio diante da chama de uma vela refletida no espelho"
+  },
+  "mesa": {
+   "arquivo": "mesa.webp",
+   "largura": 984,
+   "altura": 1200,
+   "titulo": "Natureza-morta com flores e frutas",
+   "autor": "Henri Fantin-Latour",
+   "ano": "1866",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mesa com cesta de frutas e um vaso de lilases"
+  },
+  "aguia": {
+   "arquivo": "aguia.webp",
+   "largura": 1200,
+   "altura": 658,
+   "titulo": "O coração dos Andes",
+   "autor": "Frederic Edwin Church",
+   "ano": "1859",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Vale amplo com cachoeira, floresta e montanhas dos Andes"
+  },
+  "colheita": {
+   "arquivo": "colheita.webp",
+   "largura": 1200,
+   "altura": 884,
+   "titulo": "Os ceifeiros",
+   "autor": "Pieter Bruegel, o Velho",
+   "ano": "1565",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Camponeses colhem o trigo e descansam à sombra de uma árvore",
+   "foco": "72% 50%"
+  },
+  "familia": {
+   "arquivo": "familia.webp",
+   "largura": 1200,
+   "altura": 949,
+   "titulo": "Primeiros passos, a partir de Millet",
+   "autor": "Vincent van Gogh",
+   "ano": "1890",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Criança dá os primeiros passos em direção ao pai, amparada pela mãe"
+  },
+  "noite": {
+   "arquivo": "noite.webp",
+   "largura": 1200,
+   "altura": 777,
+   "titulo": "Navio ao luar",
+   "autor": "Ivan Aivazovsky",
+   "ano": "século XIX",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Lua cheia ilumina o mar calmo e um navio",
+   "foco": "35% 40%"
+  },
+  "mulher": {
+   "arquivo": "mulher.webp",
+   "largura": 536,
+   "altura": 1200,
+   "titulo": "Penélope",
+   "autor": "Charles-François Marchal",
+   "ano": "por volta de 1868",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mulher de vestido azul, de pé, concentrada em seu trabalho de linha",
+   "foco": "50% 0%"
+  },
+  "carta": {
+   "arquivo": "carta.webp",
+   "largura": 831,
+   "altura": 1200,
+   "titulo": "Mulher lendo",
+   "autor": "Camille Corot",
+   "ano": "1869 e 1870",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mulher sentada no campo, lendo um livro"
+  },
+  "musica": {
+   "arquivo": "musica.webp",
+   "largura": 935,
+   "altura": 1200,
+   "titulo": "Duas meninas ao piano",
+   "autor": "Auguste Renoir",
+   "ano": "1892",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Duas meninas tocam piano e leem a partitura"
+  },
+  "uvas": {
+   "arquivo": "uvas.webp",
+   "largura": 1200,
+   "altura": 995,
+   "titulo": "Natureza-morta com pêssegos e uvas",
+   "autor": "Auguste Renoir",
+   "ano": "1881",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Pêssegos em uma fruteira branca e azul, com cachos de uva ao lado",
+   "foco": "60% 50%"
+  },
+  "abraco": {
+   "arquivo": "abraco.webp",
+   "largura": 872,
+   "altura": 1200,
+   "titulo": "Jovem mãe contempla seu filho",
+   "autor": "William Bouguereau",
+   "ano": "1871",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mãe olha com ternura para o filho pequeno no colo",
+   "foco": "50% 25%"
+  },
+  "amigas": {
+   "arquivo": "amigas.webp",
+   "largura": 1200,
+   "altura": 923,
+   "titulo": "Duas jovens camponesas",
+   "autor": "Camille Pissarro",
+   "ano": "1891 a 1892",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Duas camponesas conversam durante o descanso no campo",
+   "foco": "33% 40%"
+  },
+  "relogio": {
+   "arquivo": "relogio.webp",
+   "largura": 1200,
+   "altura": 943,
+   "titulo": "Campo de trigo com ciprestes",
+   "autor": "Vincent van Gogh",
+   "ano": "1889",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Campo de trigo dourado, ciprestes e nuvens em redemoinho",
+   "foco": "78% 50%"
+  },
+  "maria": {
+   "arquivo": "maria.webp",
+   "largura": 899,
+   "altura": 1200,
+   "titulo": "Descanso na fuga para o Egito",
+   "autor": "Gerard David",
+   "ano": "por volta de 1512",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Maria, de manto azul, com o Menino Jesus no colo, descansa na estrada",
+   "foco": "50% 35%"
+  },
+  "cozinha": {
+   "arquivo": "cozinha.webp",
+   "largura": 1200,
+   "altura": 871,
+   "titulo": "Natureza-morta",
+   "autor": "Georg Flegel",
+   "ano": "por volta de 1625",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Mesa com jarro, copo, pão, limão e nozes",
+   "foco": "85% 50%"
+  },
+  "ceu": {
+   "arquivo": "ceu.webp",
+   "largura": 1200,
+   "altura": 923,
+   "titulo": "Campos de trigo",
+   "autor": "Jacob van Ruisdael",
+   "ano": "por volta de 1670",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Estrada entre campos sob um grande céu de nuvens"
+  },
+  "ester": {
+   "arquivo": "ester.webp",
+   "largura": 1200,
+   "altura": 913,
+   "titulo": "Ester diante de Assuero",
+   "autor": "Artemisia Gentileschi",
+   "ano": "década de 1620",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Ester, em vestido dourado, diante do rei no trono",
+   "foco": "0% 40%"
+  },
+  "jose": {
+   "arquivo": "jose.webp",
+   "largura": 1200,
+   "altura": 547,
+   "titulo": "A história de José",
+   "autor": "Biagio d'Antonio",
+   "ano": "século XV",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Cenas da vida de José em uma cidade antiga, com mercadores e o palácio"
+  },
+  "pedro": {
+   "arquivo": "pedro.webp",
+   "largura": 846,
+   "altura": 1200,
+   "titulo": "As lágrimas de São Pedro",
+   "autor": "Jusepe de Ribera",
+   "ano": "por volta de 1612",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Pedro, idoso, olha para o céu com as mãos unidas",
+   "foco": "50% 25%"
+  },
+  "tempestade": {
+   "arquivo": "tempestade.webp",
+   "largura": 1200,
+   "altura": 987,
+   "titulo": "Cristo dormindo durante a tempestade",
+   "autor": "Eugène Delacroix",
+   "ano": "por volta de 1853",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "Barco sacudido pelas ondas enquanto Jesus dorme"
+  },
+  "tobias": {
+   "arquivo": "tobias.webp",
+   "largura": 1200,
+   "altura": 468,
+   "titulo": "Tobias e o anjo",
+   "autor": "Davide Ghirlandaio",
+   "ano": "por volta de 1479",
+   "acervo": "Metropolitan Museum of Art, Nova York",
+   "alt": "O anjo acompanha o jovem Tobias à beira de um rio",
+   "foco": "24% 50%"
+  },
+  "prodigo": {
+   "arquivo": "prodigo.webp",
+   "largura": 920,
+   "altura": 1200,
+   "titulo": "O retorno do filho pródigo",
+   "autor": "Rembrandt",
+   "ano": "por volta de 1668",
+   "acervo": "Museu Hermitage, São Petersburgo",
+   "alt": "Pai idoso abraça o filho ajoelhado que voltou para casa",
+   "foco": "30% 40%"
+  },
+  "sermao": {
+   "arquivo": "sermao.webp",
+   "largura": 1094,
+   "altura": 1200,
+   "titulo": "O sermão da montanha",
+   "autor": "Carl Bloch",
+   "ano": "1877",
+   "acervo": "Museu de História Nacional, Castelo de Frederiksborg",
+   "alt": "Jesus ensina a multidão reunida em um monte"
+  },
+  "jesus": {
+   "arquivo": "jesus.webp",
+   "largura": 1200,
+   "altura": 946,
+   "titulo": "Cristo e o jovem rico",
+   "autor": "Heinrich Hofmann",
+   "ano": "1889",
+   "acervo": "Riverside Church, Nova York",
+   "alt": "Jesus, de manto azul, conversa com um jovem",
+   "foco": "20% 20%"
+  },
+  "consolo": {
+   "arquivo": "consolo.webp",
+   "largura": 857,
+   "altura": 1200,
+   "titulo": "Cristo consolador",
+   "autor": "Carl Bloch",
+   "ano": "1875",
+   "acervo": "",
+   "alt": "Jesus acolhe pessoas cansadas e aflitas junto de si"
+  },
+  "samaritano": {
+   "arquivo": "samaritano.webp",
+   "largura": 488,
+   "altura": 602,
+   "titulo": "O bom samaritano, a partir de Delacroix",
+   "autor": "Vincent van Gogh",
+   "ano": "1890",
+   "acervo": "Museu Kröller-Müller, Otterlo",
+   "alt": "O samaritano ajuda o homem ferido a subir no cavalo"
+  },
+  "noe": {
+   "arquivo": "noe.webp",
+   "largura": 488,
+   "altura": 425,
+   "titulo": "A arca de Noé",
+   "autor": "Edward Hicks",
+   "ano": "1846",
+   "acervo": "Philadelphia Museum of Art",
+   "alt": "Animais entram aos pares na arca"
+  },
+  "moises": {
+   "arquivo": "moises.webp",
+   "largura": 488,
+   "altura": 331,
+   "titulo": "Moisés salvo das águas",
+   "autor": "Lawrence Alma-Tadema",
+   "ano": "1904",
+   "acervo": "Coleção particular",
+   "alt": "Moisés bebê é levado em um cesto enfeitado de flores no cortejo da princesa do Egito"
+  },
+  "anunciacao": {
+   "arquivo": "anunciacao.webp",
+   "largura": 488,
+   "altura": 395,
+   "titulo": "A Anunciação",
+   "autor": "Henry Ossawa Tanner",
+   "ano": "1898",
+   "acervo": "Philadelphia Museum of Art",
+   "alt": "Maria, sentada na cama, olha para a luz do anjo"
+  },
+  "davi": {
+   "arquivo": "davi.webp",
+   "largura": 487,
+   "altura": 609,
+   "titulo": "O rei Davi tocando harpa",
+   "autor": "Gerard van Honthorst",
+   "ano": "1622",
+   "acervo": "Centraal Museum, Utrecht",
+   "alt": "Davi, coroado, toca harpa olhando para o céu"
+  },
+  "daniel": {
+   "arquivo": "daniel.webp",
+   "largura": 488,
+   "altura": 321,
+   "titulo": "A resposta de Daniel ao rei",
+   "autor": "Briton Rivière",
+   "ano": "1890",
+   "acervo": "Manchester Art Gallery",
+   "alt": "Daniel, de cabelos brancos, de pé na cova, com os leões ao lado",
+   "foco": "0% 40%"
+  },
+  "mar": {
+   "arquivo": "mar.webp",
+   "largura": 488,
+   "altura": 327,
+   "titulo": "A nona onda",
+   "autor": "Ivan Aivazovsky",
+   "ano": "1850",
+   "acervo": "Museu Russo, São Petersburgo",
+   "alt": "Sol nasce sobre o mar agitado enquanto náufragos se seguram em um mastro"
+  },
+  "rute": {
+   "arquivo": "rute.webp",
+   "largura": 951,
+   "altura": 1200,
+   "titulo": "Rute e Boaz",
+   "autor": "Gustave Doré",
+   "ano": "1866",
+   "acervo": "Galeria Bíblica de Doré; gravura mostrada aqui em tom azul",
+   "alt": "Rute, abaixada, recolhe espigas enquanto Boaz observa ao fundo",
+   "foco": "60% 75%"
+  },
+  "jo": {
+   "arquivo": "jo.webp",
+   "largura": 885,
+   "altura": 1200,
+   "titulo": "O sacrifício de Jó",
+   "autor": "William Blake",
+   "ano": "1826",
+   "acervo": "Metropolitan Museum of Art, Nova York; gravura mostrada aqui em tom azul",
+   "alt": "Jó, de costas e braços abertos, ora diante do altar, sob a luz do céu"
+  },
+  "sara": {
+   "arquivo": "sara.webp",
+   "largura": 982,
+   "altura": 1200,
+   "titulo": "Abraão e os três visitantes",
+   "autor": "Gustave Doré",
+   "ano": "1866",
+   "acervo": "Galeria Bíblica de Doré; gravura mostrada aqui em tom azul",
+   "alt": "Abraão se inclina diante de três anjos, ao cair da tarde",
+   "foco": "30% 40%"
+  }
+ },
+ "temas": {
+  "ana-profetisa": "avo",
+  "capa": "jesus",
+  "anjo": "tobias",
+  "madalena": "vela",
+  "ressurreicao": "amanhecer",
+  "viuva": "cozinha",
+  "marta": "amigas",
+  "ana-samuel": "abraco"
+ }
+}

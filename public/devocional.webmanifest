@@ -1,0 +1,17 @@
+{
+  "name": "Bom Dia com Fé",
+  "short_name": "Bom Dia com Fé",
+  "description": "Devocional diário com letras grandes e leitura em voz alta.",
+  "id": "/devocional/app",
+  "start_url": "/devocional/app",
+  "scope": "/devocional",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17498f",
+  "theme_color": "#17498f",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/devocional/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/devocional/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

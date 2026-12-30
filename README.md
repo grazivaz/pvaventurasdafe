@@ -1,3 +1,9 @@
+## 🌼 Bom Dia com Fé — `/devocional`
+
+Devocional diário para mulheres com mais de 65 anos: devocionais, orações, histórias da Bíblia e passagens explicadas, com letras grandes, leitura em voz alta e pinturas clássicas. Inclui página de vendas, acesso por código e painel. **Como publicar e vender: [docs/devocional.md](docs/devocional.md).**
+
+---
+
 ## 🖍️ Rabisquinhos — página inicial (`/`)
 
 App de desenho para bebês (1+ ano): livro de colorir de toque (13 desenhos) e tela em branco.
